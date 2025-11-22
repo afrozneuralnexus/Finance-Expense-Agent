@@ -1,0 +1,20 @@
+# Finance & Expense Agent Dependencies
+# Python 3.8+ required
+
+# Core Framework
+streamlit>=1.28.0
+
+# Google Gemini AI
+google-generativeai>=0.3.0
+
+# Data Processing
+pandas>=2.0.0
+
+# Optional: Enhanced visualizations
+plotly>=5.18.0
+
+# Optional: Excel export support
+openpyxl>=3.1.0
+
+# Optional: Environment variables management
+python-dotenv>=1.0.0
